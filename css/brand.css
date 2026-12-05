@@ -1,0 +1,46 @@
+/* =====================================================================
+   ArcMuse brand tokens
+   ---------------------------------------------------------------------
+   Colors are sampled from the ArcMuse logo: orange, yellow, cyan and
+   pink paper, black type, white paper. Change them here and the whole
+   site follows, including the 3D hero (it reads these values when it
+   starts).
+
+   --c1 to --c6 are the six service colors. Each one belongs to a
+   single service everywhere on the page, so keep the mapping:
+     --c1  Website Design
+     --c2  Software
+     --c3  Video
+     --c4  Graphics and Branding
+     --c5  Animation
+     --c6  Marketing Content
+   Each color has an --on-cX partner: the text color that sits on top
+   of it. Use #FFFFFF or var(--ink), whichever passes contrast.
+
+   BRAND PLACEHOLDER: logo files live in assets/brand/ (logo.svg,
+   logo-mark.svg, favicon.svg, og-image.png). Replace them in place.
+   ===================================================================== */
+
+:root {
+  --paper: #FFFFFF;          /* page background */
+  --ink: #0E0D0C;            /* headings, body text, primary buttons (logo black) */
+  --ink-soft: #57534E;       /* secondary text */
+  --line: #E6E3DF;           /* hairlines and borders */
+  --mist: #F6F4F1;           /* alternate section background */
+
+  --orange: #FA5901;
+  --yellow: #F9CB01;
+  --cyan:   #00BEC3;
+  --pink:   #F50157;
+  --white-paper: #F9F7F7;
+
+  --c1: var(--cyan);        --on-c1: var(--ink);   /* Website Design */
+  --c2: var(--ink);         --on-c2: #FFFFFF;      /* Software */
+  --c3: var(--pink);        --on-c3: var(--ink);   /* Video */
+  --c4: var(--yellow);      --on-c4: var(--ink);   /* Graphics and Branding */
+  --c5: var(--orange);      --on-c5: var(--ink);   /* Animation */
+  --c6: var(--white-paper); --on-c6: var(--ink);   /* Marketing Content */
+
+  --accent: var(--pink);     /* hover accent */
+  --highlight: var(--yellow);/* best value badge, final call to action */
+}
