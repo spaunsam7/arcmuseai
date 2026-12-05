@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42">
+  <!-- BRAND PLACEHOLDER: replace with the real favicon -->
+  <rect width="42" height="42" rx="10" fill="#fff"/>
+  <path d="M22.02 8.04A13 13 0 0 1 33.96 19.98" stroke="#FA5901" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M33.96 22.02A13 13 0 0 1 22.02 33.96" stroke="#F9CB01" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M19.98 33.96A13 13 0 0 1 8.04 22.02" stroke="#00BEC3" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M8.04 19.98A13 13 0 0 1 19.98 8.04" stroke="#F50157" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <circle cx="21" cy="21" r="5" fill="#0E0D0C"/>
+</svg>
