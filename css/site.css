@@ -124,12 +124,12 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 .sticker.is-dragging { cursor: grabbing; z-index: 5; animation: none; box-shadow: 0 0 0 6px #fff, 18px 22px 0 6px rgba(14, 13, 12, .3); }
 @keyframes slap { from { opacity: 0; transform: translate(var(--tx, 0px), var(--ty, 0px)) rotate(calc(var(--r, 0deg) - 18deg)) scale(1.6); } to { opacity: 1; transform: translate(var(--tx, 0px), var(--ty, 0px)) rotate(var(--r, 0deg)) scale(1); } }
 @keyframes wiggle { 0%, 100% { transform: translate(var(--tx, 0px), var(--ty, 0px)) rotate(var(--r, 0deg)); } 30% { transform: translate(var(--tx, 0px), var(--ty, 0px)) rotate(calc(var(--r, 0deg) + 5deg)) scale(1.04); } 65% { transform: translate(var(--tx, 0px), var(--ty, 0px)) rotate(calc(var(--r, 0deg) - 3deg)) scale(1.04); } }
-.st-web { --sk: var(--cyan); --r: -7deg; left: 48%; top: 51%; --in: 1.0s; }
-.st-soft { --sk: var(--ink); color: #fff; --r: 5deg; left: 73%; top: 47%; --in: 1.1s; }
-.st-video { --sk: var(--pink); --r: -3deg; left: 60%; top: 65.5%; --in: 1.2s; }
-.st-anim { --sk: var(--orange); --r: 7deg; left: 77%; top: 63%; --in: 1.3s; }
-.st-brand { --sk: var(--yellow); --r: 4deg; left: 47%; top: 78%; --in: 1.4s; }
-.st-mkt { --sk: #fff; --r: -6deg; left: 68%; top: 80%; --in: 1.5s; }
+.st-web { --sk: var(--cyan); --r: -7deg; left: 48%; top: 43%; --in: 1.0s; }
+.st-soft { --sk: var(--ink); color: #fff; --r: 5deg; left: 73%; top: 39%; --in: 1.1s; }
+.st-video { --sk: var(--pink); --r: -3deg; left: 60%; top: 57.5%; --in: 1.2s; }
+.st-anim { --sk: var(--orange); --r: 7deg; left: 77%; top: 55%; --in: 1.3s; }
+.st-brand { --sk: var(--yellow); --r: 4deg; left: 47%; top: 70%; --in: 1.4s; }
+.st-mkt { --sk: #fff; --r: -6deg; left: 68%; top: 72%; --in: 1.5s; }
 .st-miami { --sk: var(--yellow); --r: 12deg; right: 3%; top: 2%; --in: 1.6s; border-radius: 50%; width: 4.4em; height: 4.4em; padding: 0; display: grid; place-items: center; text-align: center; font-size: clamp(.8rem, .7rem + .4vw, 1.05rem); line-height: 1.05; white-space: normal; border-width: 3px; }
 .st-miami::after { display: none; }
 
