@@ -93,8 +93,6 @@
       });
     });
 
-    // Hero: the pasted posts drop onto the wall once, after load.
-    gsap.from('.hero .paste', { y: -40, opacity: 0, duration: 0.8, ease: 'back.out(1.7)', stagger: 0.12, delay: 0.3, clearProps: 'opacity' });
 
     // Studio wall: posts land one after another.
     gsap.from('.studio-wall .paste', {
