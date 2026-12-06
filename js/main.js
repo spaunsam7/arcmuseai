@@ -466,7 +466,7 @@
     var planSel = document.getElementById('f-plan');
     var errorEl = form.querySelector('.form-error');
     var TO = 'sam@arcmuseai.com';
-    var PLAN = { 'all-in': 0, 'all-in-pro': 1, 'video-animation': 2, 'design-graphics': 3, 'one-off': 4 };
+    var PLAN = { 'all-in': 0, 'one-off': 1 };
     var opener = null;
     var openForm = function (plan, trigger) {
       opener = trigger || null;
