@@ -134,7 +134,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 .st-miami::after { display: none; }
 
 .spray-tools { position: absolute; left: var(--gutter); bottom: 18px; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; padding: 10px 12px 10px 14px; border-radius: 999px; background: #fff; border: 3px solid var(--ink); box-shadow: 5px 6px 0 var(--ink); }
-.spray-label { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: .9375rem; }
+.spray-label { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 1.0625rem; }
 .spray-label svg { width: 22px; height: 22px; flex: none; }
 .spray-hint-touch { display: none; }
 .cans { display: flex; gap: 6px; }
@@ -160,6 +160,15 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 .spark { width: 18px; height: 18px; fill: var(--pink); flex: none; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
+
+/* Work strip: real work sliding along the base of the wall */
+.work-strip { position: relative; z-index: 6; overflow: hidden; width: 102%; margin-left: -1%; transform: rotate(-1.4deg); }
+.work-strip-track { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+.ws-run { display: flex; gap: 16px; padding: 14px 16px 14px 0; }
+.ws-run img { height: clamp(92px, 13vw, 148px); aspect-ratio: 4 / 5; object-fit: cover; border: 5px solid #fff; border-radius: 6px; box-shadow: 5px 6px 0 rgba(14, 13, 12, .3); background: #fff; }
+.ws-run img:nth-child(odd) { transform: rotate(-2deg); }
+.ws-run img:nth-child(even) { transform: rotate(1.6deg); }
+.work-strip:hover .work-strip-track { animation-play-state: paused; }
 
 /* ---------- 3. Services: sticky intro + illustrated stack ---------- */
 .menu { padding-block: var(--pad-rest) var(--pad-sell); }
