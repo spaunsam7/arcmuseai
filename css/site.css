@@ -62,7 +62,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 .site-header.is-scrolled { border-bottom-color: var(--line); }
 .header-inner { display: flex; align-items: center; gap: 24px; height: var(--header-h); }
 .brand { display: inline-flex; align-items: center; text-decoration: none; flex: none; }
-.brand img { height: 36px; width: auto; }
+.brand img { height: 46px; width: auto; }
 .nav { margin-left: auto; }
 .nav ul { list-style: none; display: flex; gap: 6px; }
 .nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 999px; text-decoration: none; font-weight: 500; color: var(--ink-soft); transition: color .2s ease, background-color .2s ease; }
@@ -153,7 +153,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 .proof-list li:first-child { border-left: 0; padding-left: 0; }
 .proof-list strong { display: block; font: 800 clamp(1.75rem, 1rem + 2.3vw, 3.25rem)/1 var(--display); letter-spacing: -.035em; }
 .proof-list span { display: block; margin-top: 10px; font-size: var(--fs-small); line-height: 1.4; color: var(--ink-soft); }
-.marquee { overflow: hidden; background: var(--yellow); border-block: 3px solid var(--ink); }
+.marquee { overflow: hidden; background: var(--ink); color: #fff; border-block: 3px solid var(--ink); }
 .marquee-track { display: flex; width: max-content; animation: marquee 38s linear infinite; }
 .mq-run { display: flex; align-items: center; gap: 28px; padding: 14px 14px; white-space: nowrap; font: 700 clamp(1.125rem, .9rem + .8vw, 1.625rem)/1 var(--display); }
 .mq-lead { font-family: var(--text); font-weight: 600; font-size: .7em; }
@@ -216,12 +216,12 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 .compare .us { background: color-mix(in srgb, var(--yellow) 26%, #fff); color: var(--ink); font-weight: 600; }
 .compare thead .us { background: var(--ink); color: #fff; font-size: 1.25rem; }
 
-/* ---------- 5. Pricing: cyan band ---------- */
+/* ---------- 5. Pricing band ---------- */
 .band { position: relative; }
-.tear { position: absolute; left: 0; width: 100%; height: 36px; fill: var(--cyan); pointer-events: none; }
+.tear { position: absolute; left: 0; width: 100%; height: 36px; fill: var(--mist); pointer-events: none; }
 .tear-top { top: -35px; }
 .tear-bottom { bottom: -35px; }
-.pricing { background: var(--cyan); padding-block: var(--pad-sell); margin-block: 36px; z-index: 1; }
+.pricing { background: var(--mist); padding-block: var(--pad-sell); margin-block: 36px; z-index: 1; }
 .pricing-head h2 { font-size: clamp(2.6rem, 1.6rem + 3.4vw, 4.75rem); line-height: .95; letter-spacing: -.045em; }
 .pricing-head p { margin-top: 16px; max-width: 52ch; font-size: var(--fs-lead); }
 .section-head { margin-bottom: clamp(36px, 4.5vw, 56px); }
@@ -247,6 +247,11 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 .plan-flagship .plan-price .amount { font-size: clamp(3.5rem, 2.6rem + 3vw, 5.5rem); }
 .plan-flagship .plan-desc { font-size: var(--fs-lead); }
 .plan-flagship .btn { margin-top: 28px; align-self: flex-start; }
+.plan-oneoff { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 72px); }
+.plan-oneoff h3 { font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem); }
+.plan-oneoff .btn { margin-top: 28px; align-self: flex-start; }
+.plan-oneoff .plan-price { display: flex; align-items: baseline; gap: 10px; }
+.plan-oneoff .plan-price .amount { font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.25rem); }
 .plan-main { display: flex; flex-direction: column; }
 .plan-fineprint { margin-top: 14px; font-size: var(--fs-small); color: var(--ink-soft); }
 .badge { align-self: flex-start; display: inline-block; padding: 7px 14px; border-radius: 999px; background: var(--yellow); color: var(--ink); font-weight: 700; font-size: .9375rem; line-height: 1.2; border: 2px solid var(--ink); }
@@ -454,6 +459,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
   .dish-ill { justify-self: end; }
   .plans { grid-template-columns: 1fr; }
   .plan-flagship { grid-template-columns: 1fr; transform: none; box-shadow: 8px 8px 0 var(--ink); }
+  .plan-oneoff { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }
   .st2, .st3 { margin-top: 0; }
   .how-path { display: none; }
